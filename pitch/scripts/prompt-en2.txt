@@ -1,0 +1,41 @@
+Hey Sarah, your flight to Rome has moved to gate C11. I’ll guide you there when it’s time.
+
+<break time="2.8s" />
+
+Sarah, boarding for your flight to Rome has started at gate C11. You are about 6 minutes away on foot.
+
+<break time="2.8s" />
+
+Hey Sarah, your flight to Rome has moved to gate D02. I’ll guide you there when it’s time.
+
+<break time="2.8s" />
+
+Sarah, boarding for your flight to Rome has started at gate D02. You are about 6 minutes away on foot.
+
+<break time="2.8s" />
+
+Sarah, your flight to Rome is delayed by 20 minutes. New boarding time is 15:30. You have time for a coffee.
+
+<break time="2.8s" />
+
+Sarah, your flight to Rome is delayed by 30 minutes. New boarding time is 16:00. You have time for a coffee.
+
+<break time="2.8s" />
+
+Good news, Sarah. Your flight to Rome has made up time. Boarding is back at 15:10.
+
+<break time="2.8s" />
+
+Hey Max, your gate has changed to C04. Stay close to Mum, she knows the way.
+
+<break time="2.8s" />
+
+Max, it is time to board. Hold Mum’s hand, you are going to the plane now.
+
+<break time="2.8s" />
+
+Hey Max, your gate has changed to C11. Stay close to Mum, she knows the way.
+
+<break time="2.8s" />
+
+Hey Max, your gate has changed to D02. Stay close to Mum, she knows the way.

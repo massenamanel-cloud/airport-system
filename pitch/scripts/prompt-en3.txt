@@ -1,0 +1,41 @@
+Max, your plane is running a little late. No rush, you can keep playing.
+
+<break time="2.8s" />
+
+Good news, Max. Your plane is back on time.
+
+<break time="2.8s" />
+
+Hey Max, you’re getting a little far away. Please stay where you are. Mum is coming.
+
+<break time="2.8s" />
+
+Max has moved outside your selected proximity range. He is near the bookshop.
+
+<break time="2.8s" />
+
+Max has moved outside your selected proximity range. He is near the coffee bar.
+
+<break time="2.8s" />
+
+Max has moved outside your selected proximity range. He is near the duty free shop.
+
+<break time="2.8s" />
+
+Max has moved outside your selected proximity range. He is near the play area.
+
+<break time="2.8s" />
+
+Max has moved outside your selected proximity range. He is near the lounge.
+
+<break time="2.8s" />
+
+Max is back with you.
+
+<break time="2.8s" />
+
+Hey Matheo, your flight to London has moved to Gate B12. Boarding starts in 25 minutes.
+
+<break time="2.8s" />
+
+Done. From now on, I will speak English with you.

@@ -1,0 +1,41 @@
+Hey Matheo, your flight to London has moved to gate B12. I’ll guide you there when it’s time.
+
+<break time="2.8s" />
+
+Matheo, boarding for your flight to London has started at gate B12. You are about 8 minutes away on foot.
+
+<break time="2.8s" />
+
+Hey Matheo, your flight to London has moved to gate A21. I’ll guide you there when it’s time.
+
+<break time="2.8s" />
+
+Matheo, boarding for your flight to London has started at gate A21. You are about 8 minutes away on foot.
+
+<break time="2.8s" />
+
+Hey Matheo, your flight to London has moved to gate B18. I’ll guide you there when it’s time.
+
+<break time="2.8s" />
+
+Matheo, boarding for your flight to London has started at gate B18. You are about 8 minutes away on foot.
+
+<break time="2.8s" />
+
+Matheo, your flight to London is delayed by 20 minutes. New boarding time is 14:55. You have time for a coffee.
+
+<break time="2.8s" />
+
+Matheo, your flight to London is delayed by 30 minutes. New boarding time is 15:25. You have time for a coffee.
+
+<break time="2.8s" />
+
+Good news, Matheo. Your flight to London has made up time. Boarding is back at 14:35.
+
+<break time="2.8s" />
+
+Hey Sarah, your flight to Rome has moved to gate C04. I’ll guide you there when it’s time.
+
+<break time="2.8s" />
+
+Sarah, boarding for your flight to Rome has started at gate C04. You are about 6 minutes away on foot.

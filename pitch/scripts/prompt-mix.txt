@@ -1,0 +1,9 @@
+C’est noté. Désormais, je vous parlerai en français.
+
+<break time="2.8s" />
+
+Hecho. A partir de ahora te hablaré en español.
+
+<break time="2.8s" />
+
+かしこまりました。これからは日本語でご案内します。

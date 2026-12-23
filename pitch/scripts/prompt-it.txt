@@ -1,0 +1,37 @@
+Ciao Sofia, il tuo volo per Roma è stato spostato al gate C04. Ti guiderò io quando sarà il momento.
+
+<break time="2.8s" />
+
+Sofia, è iniziato l’imbarco del tuo volo per Roma al gate C04. Sono circa 4 minuti a piedi da dove ti trovi.
+
+<break time="2.8s" />
+
+Ciao Sofia, il tuo volo per Roma è stato spostato al gate C11. Ti guiderò io quando sarà il momento.
+
+<break time="2.8s" />
+
+Sofia, è iniziato l’imbarco del tuo volo per Roma al gate C11. Sono circa 4 minuti a piedi da dove ti trovi.
+
+<break time="2.8s" />
+
+Ciao Sofia, il tuo volo per Roma è stato spostato al gate D02. Ti guiderò io quando sarà il momento.
+
+<break time="2.8s" />
+
+Sofia, è iniziato l’imbarco del tuo volo per Roma al gate D02. Sono circa 4 minuti a piedi da dove ti trovi.
+
+<break time="2.8s" />
+
+Sofia, il tuo volo per Roma è in ritardo di 20 minuti. Il nuovo imbarco è alle 15:30. Hai tempo per un caffè.
+
+<break time="2.8s" />
+
+Sofia, il tuo volo per Roma è in ritardo di 30 minuti. Il nuovo imbarco è alle 16:00. Hai tempo per un caffè.
+
+<break time="2.8s" />
+
+Buone notizie, Sofia. Il tuo volo per Roma ha recuperato il ritardo. L’imbarco torna alle 15:10.
+
+<break time="2.8s" />
+
+Fatto. D’ora in poi ti parlerò in italiano.

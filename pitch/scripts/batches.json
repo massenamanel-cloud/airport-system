@@ -1,0 +1,344 @@
+{
+ "en1": [
+  {
+   "lang": "en",
+   "text": "Hey Matheo, your flight to London has moved to gate B12. I’ll guide you there when it’s time."
+  },
+  {
+   "lang": "en",
+   "text": "Matheo, boarding for your flight to London has started at gate B12. You are about 8 minutes away on foot."
+  },
+  {
+   "lang": "en",
+   "text": "Hey Matheo, your flight to London has moved to gate A21. I’ll guide you there when it’s time."
+  },
+  {
+   "lang": "en",
+   "text": "Matheo, boarding for your flight to London has started at gate A21. You are about 8 minutes away on foot."
+  },
+  {
+   "lang": "en",
+   "text": "Hey Matheo, your flight to London has moved to gate B18. I’ll guide you there when it’s time."
+  },
+  {
+   "lang": "en",
+   "text": "Matheo, boarding for your flight to London has started at gate B18. You are about 8 minutes away on foot."
+  },
+  {
+   "lang": "en",
+   "text": "Matheo, your flight to London is delayed by 20 minutes. New boarding time is 14:55. You have time for a coffee."
+  },
+  {
+   "lang": "en",
+   "text": "Matheo, your flight to London is delayed by 30 minutes. New boarding time is 15:25. You have time for a coffee."
+  },
+  {
+   "lang": "en",
+   "text": "Good news, Matheo. Your flight to London has made up time. Boarding is back at 14:35."
+  },
+  {
+   "lang": "en",
+   "text": "Hey Sarah, your flight to Rome has moved to gate C04. I’ll guide you there when it’s time."
+  },
+  {
+   "lang": "en",
+   "text": "Sarah, boarding for your flight to Rome has started at gate C04. You are about 6 minutes away on foot."
+  }
+ ],
+ "en2": [
+  {
+   "lang": "en",
+   "text": "Hey Sarah, your flight to Rome has moved to gate C11. I’ll guide you there when it’s time."
+  },
+  {
+   "lang": "en",
+   "text": "Sarah, boarding for your flight to Rome has started at gate C11. You are about 6 minutes away on foot."
+  },
+  {
+   "lang": "en",
+   "text": "Hey Sarah, your flight to Rome has moved to gate D02. I’ll guide you there when it’s time."
+  },
+  {
+   "lang": "en",
+   "text": "Sarah, boarding for your flight to Rome has started at gate D02. You are about 6 minutes away on foot."
+  },
+  {
+   "lang": "en",
+   "text": "Sarah, your flight to Rome is delayed by 20 minutes. New boarding time is 15:30. You have time for a coffee."
+  },
+  {
+   "lang": "en",
+   "text": "Sarah, your flight to Rome is delayed by 30 minutes. New boarding time is 16:00. You have time for a coffee."
+  },
+  {
+   "lang": "en",
+   "text": "Good news, Sarah. Your flight to Rome has made up time. Boarding is back at 15:10."
+  },
+  {
+   "lang": "en",
+   "text": "Hey Max, your gate has changed to C04. Stay close to Mum, she knows the way."
+  },
+  {
+   "lang": "en",
+   "text": "Max, it is time to board. Hold Mum’s hand, you are going to the plane now."
+  },
+  {
+   "lang": "en",
+   "text": "Hey Max, your gate has changed to C11. Stay close to Mum, she knows the way."
+  },
+  {
+   "lang": "en",
+   "text": "Hey Max, your gate has changed to D02. Stay close to Mum, she knows the way."
+  }
+ ],
+ "en3": [
+  {
+   "lang": "en",
+   "text": "Max, your plane is running a little late. No rush, you can keep playing."
+  },
+  {
+   "lang": "en",
+   "text": "Good news, Max. Your plane is back on time."
+  },
+  {
+   "lang": "en",
+   "text": "Hey Max, you’re getting a little far away. Please stay where you are. Mum is coming."
+  },
+  {
+   "lang": "en",
+   "text": "Max has moved outside your selected proximity range. He is near the bookshop."
+  },
+  {
+   "lang": "en",
+   "text": "Max has moved outside your selected proximity range. He is near the coffee bar."
+  },
+  {
+   "lang": "en",
+   "text": "Max has moved outside your selected proximity range. He is near the duty free shop."
+  },
+  {
+   "lang": "en",
+   "text": "Max has moved outside your selected proximity range. He is near the play area."
+  },
+  {
+   "lang": "en",
+   "text": "Max has moved outside your selected proximity range. He is near the lounge."
+  },
+  {
+   "lang": "en",
+   "text": "Max is back with you."
+  },
+  {
+   "lang": "en",
+   "text": "Hey Matheo, your flight to London has moved to Gate B12. Boarding starts in 25 minutes."
+  },
+  {
+   "lang": "en",
+   "text": "Done. From now on, I will speak English with you."
+  }
+ ],
+ "it": [
+  {
+   "lang": "it",
+   "text": "Ciao Sofia, il tuo volo per Roma è stato spostato al gate C04. Ti guiderò io quando sarà il momento."
+  },
+  {
+   "lang": "it",
+   "text": "Sofia, è iniziato l’imbarco del tuo volo per Roma al gate C04. Sono circa 4 minuti a piedi da dove ti trovi."
+  },
+  {
+   "lang": "it",
+   "text": "Ciao Sofia, il tuo volo per Roma è stato spostato al gate C11. Ti guiderò io quando sarà il momento."
+  },
+  {
+   "lang": "it",
+   "text": "Sofia, è iniziato l’imbarco del tuo volo per Roma al gate C11. Sono circa 4 minuti a piedi da dove ti trovi."
+  },
+  {
+   "lang": "it",
+   "text": "Ciao Sofia, il tuo volo per Roma è stato spostato al gate D02. Ti guiderò io quando sarà il momento."
+  },
+  {
+   "lang": "it",
+   "text": "Sofia, è iniziato l’imbarco del tuo volo per Roma al gate D02. Sono circa 4 minuti a piedi da dove ti trovi."
+  },
+  {
+   "lang": "it",
+   "text": "Sofia, il tuo volo per Roma è in ritardo di 20 minuti. Il nuovo imbarco è alle 15:30. Hai tempo per un caffè."
+  },
+  {
+   "lang": "it",
+   "text": "Sofia, il tuo volo per Roma è in ritardo di 30 minuti. Il nuovo imbarco è alle 16:00. Hai tempo per un caffè."
+  },
+  {
+   "lang": "it",
+   "text": "Buone notizie, Sofia. Il tuo volo per Roma ha recuperato il ritardo. L’imbarco torna alle 15:10."
+  },
+  {
+   "lang": "it",
+   "text": "Fatto. D’ora in poi ti parlerò in italiano."
+  }
+ ],
+ "de": [
+  {
+   "lang": "de",
+   "text": "Hallo Matheo, dein Flug nach London wurde auf Gate B12 verlegt. Ich führe dich hin, wenn es so weit ist."
+  },
+  {
+   "lang": "de",
+   "text": "Matheo, das Boarding für deinen Flug nach London hat an Gate B12 begonnen. Du brauchst etwa 8 Minuten zu Fuß."
+  },
+  {
+   "lang": "de",
+   "text": "Hallo Matheo, dein Flug nach London wurde auf Gate A21 verlegt. Ich führe dich hin, wenn es so weit ist."
+  },
+  {
+   "lang": "de",
+   "text": "Matheo, das Boarding für deinen Flug nach London hat an Gate A21 begonnen. Du brauchst etwa 8 Minuten zu Fuß."
+  },
+  {
+   "lang": "de",
+   "text": "Hallo Matheo, dein Flug nach London wurde auf Gate B18 verlegt. Ich führe dich hin, wenn es so weit ist."
+  },
+  {
+   "lang": "de",
+   "text": "Matheo, das Boarding für deinen Flug nach London hat an Gate B18 begonnen. Du brauchst etwa 8 Minuten zu Fuß."
+  },
+  {
+   "lang": "de",
+   "text": "Matheo, dein Flug nach London hat 20 Minuten Verspätung. Das Boarding beginnt jetzt um 14:55 Uhr. Du hast noch Zeit für einen Kaffee."
+  },
+  {
+   "lang": "de",
+   "text": "Matheo, dein Flug nach London hat 30 Minuten Verspätung. Das Boarding beginnt jetzt um 15:25 Uhr. Du hast noch Zeit für einen Kaffee."
+  },
+  {
+   "lang": "de",
+   "text": "Gute Nachrichten, Matheo. Dein Flug nach London hat die Zeit aufgeholt. Das Boarding ist wieder um 14:35 Uhr."
+  },
+  {
+   "lang": "de",
+   "text": "Alles klar. Ab jetzt spreche ich Deutsch mit dir."
+  }
+ ],
+ "mix": [
+  {
+   "lang": "fr",
+   "text": "C’est noté. Désormais, je vous parlerai en français."
+  },
+  {
+   "lang": "es",
+   "text": "Hecho. A partir de ahora te hablaré en español."
+  },
+  {
+   "lang": "ja",
+   "text": "かしこまりました。これからは日本語でご案内します。"
+  }
+ ],
+ "fn": [
+  {
+   "lang": "en",
+   "text": "Your gate is eight minutes away. Turn left after the coffee bar."
+  },
+  {
+   "lang": "en",
+   "text": "The nearest coffee bar is two minutes ahead on your left, right next to gate B12."
+  }
+ ],
+ "enb": [
+  {
+   "lang": "en",
+   "text": "Matheo, this is the final call for your flight to London. Please go to gate B12 now."
+  },
+  {
+   "lang": "en",
+   "text": "Matheo, this is the final call for your flight to London. Please go to gate A21 now."
+  },
+  {
+   "lang": "en",
+   "text": "Matheo, this is the final call for your flight to London. Please go to gate B18 now."
+  },
+  {
+   "lang": "en",
+   "text": "Sarah, this is the final call for your flight to Rome. Please go to gate C04 now."
+  },
+  {
+   "lang": "en",
+   "text": "Sarah, this is the final call for your flight to Rome. Please go to gate C11 now."
+  },
+  {
+   "lang": "en",
+   "text": "Sarah, this is the final call for your flight to Rome. Please go to gate D02 now."
+  },
+  {
+   "lang": "en",
+   "text": "Max, it’s time to go. Walk with Mum to the gate now."
+  },
+  {
+   "lang": "en",
+   "text": "Matheo, this is an emergency. Please leave the terminal calmly through the nearest exit. I’ll guide you."
+  },
+  {
+   "lang": "en",
+   "text": "Sarah, this is an emergency. Please leave the terminal calmly through the nearest exit. I’ll guide you."
+  },
+  {
+   "lang": "en",
+   "text": "Max, this is an emergency. Please leave the terminal calmly through the nearest exit. I’ll guide you."
+  }
+ ],
+ "itb": [
+  {
+   "lang": "it",
+   "text": "Sofia, questa è l’ultima chiamata per il tuo volo per Roma. Vai subito al gate C04."
+  },
+  {
+   "lang": "it",
+   "text": "Sofia, questa è l’ultima chiamata per il tuo volo per Roma. Vai subito al gate C11."
+  },
+  {
+   "lang": "it",
+   "text": "Sofia, questa è l’ultima chiamata per il tuo volo per Roma. Vai subito al gate D02."
+  },
+  {
+   "lang": "it",
+   "text": "Sofia, questa è un’emergenza. Lascia il terminal con calma dall’uscita più vicina. Ti guido io."
+  }
+ ],
+ "deb": [
+  {
+   "lang": "de",
+   "text": "Matheo, das ist der letzte Aufruf für deinen Flug nach London. Bitte geh jetzt zu Gate B12."
+  },
+  {
+   "lang": "de",
+   "text": "Matheo, das ist der letzte Aufruf für deinen Flug nach London. Bitte geh jetzt zu Gate A21."
+  },
+  {
+   "lang": "de",
+   "text": "Matheo, das ist der letzte Aufruf für deinen Flug nach London. Bitte geh jetzt zu Gate B18."
+  },
+  {
+   "lang": "de",
+   "text": "Matheo, dies ist ein Notfall. Bitte verlasse das Terminal ruhig über den nächsten Ausgang. Ich führe dich."
+  }
+ ],
+ "go": [
+  {
+   "lang": "en",
+   "text": "Matheo, time to head to gate B12. It’s about 8 minutes on foot. I’ll guide you."
+  },
+  {
+   "lang": "en",
+   "text": "Sarah, time to head to gate C11. It’s about 6 minutes on foot. I’ll guide you."
+  },
+  {
+   "lang": "en",
+   "text": "Max, time to head to gate C11. It’s about 6 minutes on foot. I’ll guide you."
+  },
+  {
+   "lang": "it",
+   "text": "Sofia, è ora di andare al gate C11. Sono circa 4 minuti a piedi. Ti guido io."
+  }
+ ]
+}

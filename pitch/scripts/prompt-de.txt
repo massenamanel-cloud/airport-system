@@ -1,0 +1,37 @@
+Hallo Matheo, dein Flug nach London wurde auf Gate B12 verlegt. Ich führe dich hin, wenn es so weit ist.
+
+<break time="2.8s" />
+
+Matheo, das Boarding für deinen Flug nach London hat an Gate B12 begonnen. Du brauchst etwa 8 Minuten zu Fuß.
+
+<break time="2.8s" />
+
+Hallo Matheo, dein Flug nach London wurde auf Gate A21 verlegt. Ich führe dich hin, wenn es so weit ist.
+
+<break time="2.8s" />
+
+Matheo, das Boarding für deinen Flug nach London hat an Gate A21 begonnen. Du brauchst etwa 8 Minuten zu Fuß.
+
+<break time="2.8s" />
+
+Hallo Matheo, dein Flug nach London wurde auf Gate B18 verlegt. Ich führe dich hin, wenn es so weit ist.
+
+<break time="2.8s" />
+
+Matheo, das Boarding für deinen Flug nach London hat an Gate B18 begonnen. Du brauchst etwa 8 Minuten zu Fuß.
+
+<break time="2.8s" />
+
+Matheo, dein Flug nach London hat 20 Minuten Verspätung. Das Boarding beginnt jetzt um 14:55 Uhr. Du hast noch Zeit für einen Kaffee.
+
+<break time="2.8s" />
+
+Matheo, dein Flug nach London hat 30 Minuten Verspätung. Das Boarding beginnt jetzt um 15:25 Uhr. Du hast noch Zeit für einen Kaffee.
+
+<break time="2.8s" />
+
+Gute Nachrichten, Matheo. Dein Flug nach London hat die Zeit aufgeholt. Das Boarding ist wieder um 14:35 Uhr.
+
+<break time="2.8s" />
+
+Alles klar. Ab jetzt spreche ich Deutsch mit dir.
