@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/* Aside palette — matches the pitch website (paper, ink, greys). Only `alert` adds colour, and only for real alerts. */
+@theme {
+  --color-paper: #f5f5f2;
+  --color-paper-2: #efefeb;
+  --color-ink: #0b0b0c;
+  --color-ink-2: #2a2a2b;
+  --color-grey: #6e6e6a;
+  --color-grey-2: #a2a29d;
+  --color-grey-3: #cfcfca;
+  --color-line: #e7e7e2;
+  --color-alert: #c8102e;
+
+  /* terminal (btop / TUI look) */
+  --color-t-bg: #0a0b0d;
+  --color-t-panel: #0e1013;
+  --color-t-line: #2b3138;
+  --color-t-text: #d7dde3;
+  --color-t-dim: #6b7682;
+  --color-t-green: #7ee787;
+  --color-t-cyan: #56d4dd;
+  --color-t-amber: #f2cc60;
+  --color-t-red: #ff6b6b;
+  --color-t-magenta: #d2a8ff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
