@@ -1,0 +1,48 @@
+/* OWNER: Marcel — Child alert tab. Uses only the console's own colour variables. */
+.ca .pn-b { display: flex; flex-direction: column; gap: 10px; }
+.ca-lang { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.ca-lang > span { margin-right: 4px; color: var(--dim); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+.ca-intro { margin: 0; color: var(--dim); font-size: 13px; line-height: 1.45; }
+.ca-status { display: flex; flex-direction: column; gap: 3px; border: 1px solid var(--grn); padding: 10px 12px; background: var(--pn2); }
+.ca-status em { font-style: normal; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--grn); }
+.ca-status b { font-size: 20px; font-weight: 600; color: var(--wht); }
+.ca-status span { font-size: 11px; color: var(--dim); }
+.ca-status.is-far { border-color: var(--red); }
+.ca-status.is-far em { color: var(--red); }
+.ca-auto { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; border: 1px solid var(--ln); padding: 8px 10px; }
+.ca-auto.is-on { border-color: var(--grn); }
+.ca-auto > span { flex: 1; font-size: 12px; color: var(--dim); }
+.ca-auto.is-on > span { color: var(--tx); font-size: 13px; }
+.ca-auto label { font-size: 11px; color: var(--dim); display: flex; align-items: center; gap: 4px; }
+.ca-auto .bt:disabled, .ca-step .bt:disabled { opacity: .35; cursor: default; }
+.ca-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.ca-step { display: flex; gap: 10px; border: 1px solid var(--ln2); padding: 8px 10px; transition: border-color .2s; }
+.ca-step.is-on { border-color: var(--cyn); background: var(--pn2); }
+.ca-step > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.ca-step b { font-size: 13px; font-weight: 500; color: var(--dim); }
+.ca-step.is-on b { color: var(--wht); }
+.ca-step > div > span { font-size: 11px; color: var(--dim); }
+.ca-n { flex: none; width: 22px; height: 22px; display: grid; place-items: center; font-size: 12px; border: 1px solid var(--ln); color: var(--dim); }
+.ca-step.is-on .ca-n { background: var(--cyn); border-color: var(--cyn); color: var(--bg); }
+.ca-step.is-done .ca-n { background: var(--grn); border-color: var(--grn); color: var(--bg); }
+.ca-act { margin-top: 6px; display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.ca-heard { align-self: stretch; border-left: 2px solid var(--red); background: var(--bg); padding: 6px 10px; }
+.ca-heard > div { display: flex; justify-content: space-between; align-items: center; font-size: 10px; text-transform: uppercase; color: var(--dim); }
+.ca-heard p { margin: 4px 0 0; font-size: 14px; line-height: 1.4; color: var(--wht); }
+.ca-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; border-top: 1px solid var(--ln2); padding-top: 8px; font-size: 11px; color: var(--dim); }
+.ca-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.ca-list li { display: flex; align-items: center; gap: 10px; border: 1px solid var(--ln2); border-left: 2px solid var(--red); padding: 8px 10px; background: var(--pn2); }
+.ca-list li > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.ca-list b { font-size: 13px; font-weight: 500; color: var(--wht); }
+.ca-list li > div > span { font-size: 11px; color: var(--dim); }
+.ca-list em { font-style: normal; font-family: var(--mono); font-size: 15px; color: var(--red); }
+.ca-rank { flex: none; width: 22px; height: 22px; display: grid; place-items: center; font-size: 12px; background: var(--red); color: var(--bg); }
+.ca-list { max-height: 360px; overflow-y: auto; padding-right: 4px; }
+.ca-list li.is-live { border-color: var(--red); }
+.ca-focus .ca-ring { animation: ca-pulse 1.2s ease-out infinite; transform-origin: center; transform-box: fill-box; }
+@keyframes ca-pulse { 0% { opacity: 1; transform: scale(.6); } 100% { opacity: 0; transform: scale(1.6); } }
+.ca-rule { margin: 0; font-family: var(--mono); font-size: 13px; color: var(--wht); border-left: 2px solid var(--cyn); padding: 6px 10px; background: var(--pn2); }
+pre.ca-rule { white-space: pre; line-height: 1.5; border-left-color: var(--cyn); }
+.ca-log { font-family: var(--mono); font-size: 12px; color: var(--wht); white-space: normal; }
+.ca-log em { font-style: normal; color: var(--red); font-size: 12px; font-family: var(--mono); }
+.ca-map-tag { position: absolute; left: 12px; bottom: 12px; z-index: 40; font-family: var(--mono); font-size: 12px; color: var(--wht); background: var(--pn); border: 1px solid var(--red); border-left: 3px solid var(--red); padding: 6px 10px; cursor: pointer; }
